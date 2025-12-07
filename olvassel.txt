@@ -1,0 +1,17 @@
+készítő: Rudolf Petra
+
+URL cím:
+
+téma: Közeledik a vizsgaidőszak, ezért arra gondoltam, hogy hasznos lehet egy weboldal, ami összefoglalja a vállalatgazdaságtan tantárgy kulcsfogalmait. A weboldalon tanulókártyák segítségével lehet elsajátítani a fogalmakat és egy kvízzel lehet tesztelni a tudásunkat.
+
+JavaScript: Interaktív elemnek a kvízt szántam, amit a kvíz.js fájlba írtam meg külön.
+----> Működése: A kviz.html fájlomban csináltam egy, az űrlapok témakörnél tanult, kérdéssort, amikhez 4 válaszopció tartozik "radio" típussal, tehát csak 1 választ tud majd bejelölni a felhasználó. A válaszopcióknál megadtam az értéküket (value="wrong" vagy "correct"). A html-ben van még egy Kiértékelés gomb és 2 üres <div> az eredménynek és az üzenetnek. 
+A js-ben konstansként elmentettem a gombot és a 2 üres div-et. Ezután EventListener-rel figyelem, hogy a felhasználó kattint-e a gombomra. Létrehozok egy változót, amibe az eredményeket számolom majd össze, kezdőértéke 0. 
+Ezután végig megyek az összes kérdésen egy ciklussal, amiben először összerakom a kérdés nevét (q1, q2, q3 stb.) egy változóba, második lépésként a szelektor változót hozom létre, ami megkeresi majd azt az input elemet, amelynek q1/q2/q3 stb. neve van és be van pipálva. A cikluson belüli harmadik lépésem, hogy a valasz változóba elmentem a szelektor segítségével, hogy milyen inputot pipált be a felhasználó. Végül egy if-fel megnézem, hogy a valasz változóm létezik-e (tehát null értéknél nem megy bele az if-be) és, hogy a valasz változóm értéke megegyezik-e a correct-tel, és ha igen, akkor az eredmeny változómhoz hozzáadok egyet.
+A ciklus lefutása után az eredmény div-embe beleírom a kapott eredményt.
+Utolsó lépésként az üzenetet írom ki, ami egy elágazás. Ha 0-7 pontig teljesített, akkor bátórító üzenet, ha 8-12 pontig, akkor dicséret, ha 13 pont felett, akkor gratuláló üzenet.
+
+fonttípus: Ysabeau Infant (Google Fonts)
+----> https://fonts.google.com/share?selection.family=Ysabeau+Infant:ital,wght@0,1..1000;1,1..1000
+
+Mesterséges intelligenciát használtam a weboldal készítése során, a tananyag, kvíz és tanulókártyás html-jeimet ChatGPT-vel generáltam ki, valamint a CSS és JavaScriptnél is kértem tőle segítséget, ha problémákba ütköztem. 

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Rudolf Petra">
+    <meta name="description" content="Vállalatgazdaságtan tanulófelület: tananyag összefoglalók, tanulókártyák és kvízek, hogy könnyebben készülj a vizsgára.">
+    <meta name="keywords" content="vállalatgazdaságtan, tananyag, kártyák, kvíz, vizsga, tanulás, gazdaságinformatikus">
+
+    <title>Vállalatgazdaságtan</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ysabeau+Infant:ital,wght@0,1..1000;1,1..1000&family=Ysabeau:ital,wght@0,1..1000;1,1..1000&display=swap" rel="stylesheet">
+    <link rel="icon" href="./képek/logo_ChatGPT_Image_2025._nov._11._23_31_17-removebg-preview.png" type="image/png"> <!-- fenti ikon -->
+
+    <link rel="stylesheet" href="./css_fájlok/style.css">
+    <script src="./js_fájlok/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <section class="headerBal">
+            <img src="./képek/logo_ChatGPT_Image_2025._nov._11._23_31_17-removebg-preview.png" alt="'VG' logó">
+            <h1>Vállalatgazdaságtan</h1>
+        </section>
+        <div class="nav-wrapper">
+            <!-- EZ a “Navigáció ▼” sáv -->
+            <button class="nav-toggle" type="button">
+                Navigáció ▼
+            </button>
+
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="./index.html" class="navlink">Kezdőlap</a></li>
+                    <li><a href="./html_fájlok/tananyag.html" class="navlink">Tananyag</a></li>
+                    <li><a href="./html_fájlok/tanulokartyak.html" class="navlink">Tanulókártyák</a></li>
+                    <li><a href="./html_fájlok/kviz.html" class="navlink">Kvíz</a></li>
+                </ul>
+            </nav>
+        </div>       
+    </header>
+
+    <main>
+        <div class = "hero">
+            <article>
+                <h2 id="hozdKiMaxot">Hozd ki a maximumot a vállalatgazdaságtan vizsgádból!</h2>
+                <p>Sajátítsd el a tananyagot tanulókártyák és kvízek segítségével!</p>
+            </article>
+
+            <div class="hero-kezdolapkep">
+                <img src="./képek/kezdolapKep.png" alt="Számítógép, pénzérmék, villanykörte rajz" class="kezdolapKep">
+            </div>
+        </div>
+
+        <section class="feature-cards">
+            <article class="vagjunkbele">
+                <h3>Mire vársz még?</h3>
+                <p>Vágj bele MOST!</p>
+            </article>
+            <a href="./html_fájlok/tananyag.html" class="card">
+                <img class="konyvKep" src="./képek/konyv.png" alt="könyv">
+                <h3>Tananyag</h3>
+                <p>Olvasd végig a kulcsfogalmakat!</p>
+            </a>
+            <a href="./html_fájlok/tanulokartyak.html" class="card">
+                <img class="tanulokartyakKep" src="./képek/tanulokartyak.png" alt="tanulókártyák">
+                <h3>Tanulókártyák</h3>
+                <p>Sajátítsd el a tananyagot!</p>
+            </a>
+            <a href="./html_fájlok/kviz.html" class="card">
+                <img class="kvizKep" src="./képek/kviz.png" alt="kvíz">
+                <h3>Kvíz</h3>
+                <p>Teszteld a tudásodat!</p>
+            </a>
+        </section>
+
+        <section class="urlap">
+            <h2 id="urlapCim">Kérdésed van? Vedd fel velünk a kapcsolatot!</h2>
+            <p class="intro">Töltsd ki az alábbi űrlapot!</p>
+
+            <form id="kapcsolatForm" action="https://postman-echo.com/post" method="POST"> <!--nem működik: https://httpbin.org/post -->
+                <!-- Név (text) -->
+                <div class="form-row">
+                    <label for="name">Név*</label>
+                    <input type="text" id="name" name="name" placeholder="Vezetéknév Keresztnév">
+                    <div id="error-name" class="error-msg"></div>
+                </div>
+
+                <!-- E-mail (email) -->
+                <div class="form-row">
+                    <label for="email">E-mail cím*</label>
+                    <input type="email" id="email" name="email" placeholder="te@pelda.hu">
+                    <div id="error-email" class="error-msg"></div>
+                </div>
+
+                <!-- Telefonszám (tel) -->
+                <div class="form-row">
+                    <label for="phone">Telefonszám*</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+36...">
+                    <div id="error-phone" class="error-msg"></div>
+                </div>
+
+                <!-- Életkor (number) -->
+                <div class="form-row">
+                    <label for="age">Életkor*</label>
+                    <input type="number" id="age" name="age" min="1" max="120">
+                    <div id="error-age" class="error-msg"></div>
+                </div>
+
+                <!-- Téma (select) -->
+                <div class="form-row">
+                    <label for="topic">Kérdés témája*</label>
+                    <select id="topic" name="topic">
+                        <option value="">-- Válassz egyet --</option>
+                        <option value="tanfolyam">Tanfolyam / vizsga</option>
+                        <option value="weboldal">Weboldallal kapcsolatos kérdés</option>
+                        <option value="technikai">Technikai probléma</option>
+                        <option value="egyeb">Egyéb</option>
+                    </select>
+                    <div id="error-topic" class="error-msg"></div>
+                </div>
+
+                <!-- Kapcsolatfelvétel időpontja (date) -->
+                <div class="form-row">
+                    <label for="preferredDate">Mikor kereshetünk? (nem kötelező)</label>
+                    <input type="date" id="preferredDate" name="preferredDate">
+                    <div id="error-preferredDate" class="error-msg"></div>
+                </div>
+
+                <!-- Kapcsolatfelvételi mód (radio) -->
+                <fieldset class="form-row">
+                    <legend>Hogyan vegyük fel veled a kapcsolatot?*</legend>
+                    <label><input type="radio" name="contactMethod" value="email">E-mailben</label>                                           
+                    <label><input type="radio" name="contactMethod" value="phone">Telefonon</label>
+                    <div id="error-contact" class="error-msg"></div> 
+                </fieldset>
+
+                <!-- Adatkezelés elfogadása (checkbox) -->
+                <div class="form-row checkbox-row">
+                    <label><input type="checkbox" id="terms" name="terms">Elolvastam és elfogadom az adatkezelési tájékoztatót.*</label>
+                    <div id="error-terms" class="error-msg"></div>
+                </div>
+
+                <!-- Üzenet / kérdés (textarea) -->
+                <div class="form-row">
+                    <label for="message">Kérdésed / üzeneted*</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Írd le részletesen a kérdésed..."></textarea>
+                    <div id="error-message" class="error-msg"></div>
+                </div>
+
+                <button id="urlapButton" type="submit">Űrlap elküldése</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Készítette: Rudolf Petra</p>
+        <p>Elérhetőség: rudolf.petra01@gmail.com</p>
+        <p id="vg">Vállalatgazdaságtan © 2025</p>
+    </footer>
+</body>
+</html>

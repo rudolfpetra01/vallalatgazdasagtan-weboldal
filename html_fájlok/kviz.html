@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Rudolf Petra">
+    <meta name="description" content="Vállalatgazdaságtan tanulófelület: tananyag összefoglalók, tanulókártyák és kvízek, hogy könnyebben készülj a vizsgára.">
+    <meta name="keywords" content="vállalatgazdaságtan, tananyag, kártyák, kvíz, vizsga, tanulás, gazdaságinformatikus">
+
+    <title>Kvíz</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ysabeau+Infant:ital,wght@0,1..1000;1,1..1000&family=Ysabeau:ital,wght@0,1..1000;1,1..1000&display=swap" rel="stylesheet">
+    <link rel="icon" href="../képek/logo_ChatGPT_Image_2025._nov._11._23_31_17-removebg-preview.png" type="image/png"> <!-- fenti ikon -->
+
+    <link rel="stylesheet" href="../css_fájlok/style.css">
+    <script src="../js_fájlok/script.js" defer></script>
+    <script src="../js_fájlok/kvíz.js" defer></script>
+</head>
+<body>
+    <header>
+        <section class="headerBal">
+            <img src="../képek/logo_ChatGPT_Image_2025._nov._11._23_31_17-removebg-preview.png" alt="'VG' logó">
+            <h1>Vállalatgazdaságtan</h1>
+        </section>   
+        <div class="nav-wrapper">
+            <!-- EZ a “Navigáció ▼” sáv -->
+            <button class="nav-toggle" type="button">
+                Navigáció ▼
+            </button>
+
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="../index.html" class="navlink">Kezdőlap</a></li>
+                    <li><a href="./tananyag.html" class="navlink">Tananyag</a></li>
+                    <li><a href="./tanulokartyak.html" class="navlink">Tanulókártyák</a></li>
+                    <li><a href="./kviz.html" class="navlink">Kvíz</a></li>
+                </ul>
+            </nav>
+        </div>    
+    </header>
+
+    
+
+    <h2 id="kvizCim">Kvíz</h2>
+    <p class="description">Válaszd ki a helyes választ minden kérdésnél, majd kattints a „Kiértékelés” gombra!</p>
+
+    <div class="quiz-container">
+        <form id="quizForm">
+            <!-- 1. kérdés -->
+            <div class="question-block">
+                <p>1. Mi a vállalat?</p>
+                <label><input type="radio" name="q1" value="correct"> A) A jogi személyiséggel rendelkező üzleti vállalkozás szervezeti kerete.</label>
+                <label><input type="radio" name="q1" value="wrong"> B) Az állam által végzett gazdaságpolitikai tevékenység.</label>
+                <label><input type="radio" name="q1" value="wrong"> C) Csak részvénytársaság formájú szervezet.</label>
+                <label><input type="radio" name="q1" value="wrong"> D) A munkavállalók összessége egy országban.</label>
+            </div>
+
+            <!-- 2. kérdés -->
+            <div class="question-block">
+                <p>2. Mi az üzleti vállalkozás alapvető célja?</p>
+                <label><input type="radio" name="q2" value="wrong"> A) Az állami szabályozás betartása.</label>
+                <label><input type="radio" name="q2" value="correct"> B) Fogyasztói igények kielégítése nyereség elérése mellett.</label>
+                <label><input type="radio" name="q2" value="wrong"> C) Politikai döntések előkészítése.</label>
+                <label><input type="radio" name="q2" value="wrong"> D) Csak a tulajdonosok szórakoztatása.</label>
+            </div>
+
+            <!-- 3. kérdés -->
+            <div class="question-block">
+                <p>3. Mi a vállalat küldetése?</p>
+                <label><input type="radio" name="q3" value="wrong"> A) A munkavállalók napi munkaidő-beosztása.</label>
+                <label><input type="radio" name="q3" value="correct"> B) A vállalat alapvető céljának konkrét értelmezése, a működési kör és alapelvek meghatározása.</label>
+                <label><input type="radio" name="q3" value="wrong"> C) A vállalat logójának leírása.</label>
+                <label><input type="radio" name="q3" value="wrong"> D) A részvények kibocsátásának technikai szabályai.</label>
+            </div>
+
+            <!-- 4. kérdés -->
+            <div class="question-block">
+                <p>4. Ki számít a vállalati működés érintettjének?</p>
+                <label><input type="radio" name="q4" value="correct"> A) Minden olyan személy vagy csoport, aki/amely tartós, kölcsönös kapcsolatban áll a vállalat működésével.</label>
+                <label><input type="radio" name="q4" value="wrong"> B) Csak a tulajdonosok.</label>
+                <label><input type="radio" name="q4" value="wrong"> C) Csak az állami szervek.</label>
+                <label><input type="radio" name="q4" value="wrong"> D) Csak a közvetlen versenytársak.</label>
+            </div>
+
+            <!-- 5. kérdés -->
+            <div class="question-block">
+                <p>5. Mi a csőd?</p>
+                <label><input type="radio" name="q5" value="wrong"> A) Amikor a vállalat átmenetileg nyereségesebb lesz.</label>
+                <label><input type="radio" name="q5" value="wrong"> B) A vállalat nevének megváltoztatása.</label>
+                <label><input type="radio" name="q5" value="correct"> C) Az a jogi eljárás, amely során rendezik annak az üzleti vállalkozásnak az adósságait, amely nem képes kötelezettségeinek eleget tenni.</label>
+                <label><input type="radio" name="q5" value="wrong"> D) Az éves beszámoló elkészítése.</label>
+            </div>
+
+            <!-- 6. kérdés -->
+            <div class="question-block">
+                <p>6. Mi jellemzi az egyéni vállalkozást?</p>
+                <label><input type="radio" name="q6" value="correct"> A) Egyetlen személy tulajdonában lévő üzleti vállalkozás.</label>
+                <label><input type="radio" name="q6" value="wrong"> B) Legalább három tulajdonos szükséges hozzá.</label>
+                <label><input type="radio" name="q6" value="wrong"> C) Csak állami tulajdonban lehet.</label>
+                <label><input type="radio" name="q6" value="wrong"> D) Csak részvénytársasági formában működhet.</label>
+            </div>
+
+            <!-- 7. kérdés -->
+            <div class="question-block">
+                <p>7. Mi jellemzi a részvénytársaságot?</p>
+                <label><input type="radio" name="q7" value="wrong"> A) A tulajdonosok korlátlan személyes felelősséggel tartoznak.</label>
+                <label><input type="radio" name="q7" value="correct"> B) Tisztán tőkeegyesülés, a tulajdonosok a részvénytulajdonukon túl nem viselnek felelősséget.</label>
+                <label><input type="radio" name="q7" value="wrong"> C) Egyetlen személy lehet tulajdonos.</label>
+                <label><input type="radio" name="q7" value="wrong"> D) Nem bocsáthat ki részvényeket.</label>
+            </div>
+
+            <!-- 8. kérdés -->
+            <div class="question-block">
+                <p>8. Mi a szövetkezet egyik fontos sajátossága?</p>
+                <label><input type="radio" name="q8" value="wrong"> A) A tulajdoni hányad arányában jár a szavazati jog.</label>
+                <label><input type="radio" name="q8" value="correct"> B) Az „egy tag – egy szavazat” elv érvényesül.</label>
+                <label><input type="radio" name="q8" value="wrong"> C) Csak állami tagok lehetnek benne.</label>
+                <label><input type="radio" name="q8" value="wrong"> D) Nincs szükség tagokra, csak menedzserekre.</label>
+            </div>
+
+            <!-- 9. kérdés -->
+            <div class="question-block">
+                <p>9. Mi az állami vállalat?</p>
+                <label><input type="radio" name="q9" value="wrong"> A) Amelyik csak magánszemélyek tulajdonában van.</label>
+                <label><input type="radio" name="q9" value="correct"> B) Olyan vállalat, ahol az állam többségi tulajdonnal rendelkezik.</label>
+                <label><input type="radio" name="q9" value="wrong"> C) Olyan vállalat, amely nem végez gazdasági tevékenységet.</label>
+                <label><input type="radio" name="q9" value="wrong"> D) Mindegyik vállalat, amely adót fizet.</label>
+            </div>
+
+            <!-- 10. kérdés -->
+            <div class="question-block">
+                <p>10. Mi a fogyasztói igény?</p>
+                <label><input type="radio" name="q10" value="wrong"> A) Az állam által előírt termelési mennyiség.</label>
+                <label><input type="radio" name="q10" value="wrong"> B) A vállalat belső szabályzatainak összessége.</label>
+                <label><input type="radio" name="q10" value="correct"> C) Olyan igény, amelyet a gazdaság szereplői a piacról kívánnak kielégíteni.</label>
+                <label><input type="radio" name="q10" value="wrong"> D) A munkavállalók bérigénye.</label>
+            </div>
+
+            <!-- 11. kérdés -->
+            <div class="question-block">
+                <p>11. Mi a marketing lényege?</p>
+                <label><input type="radio" name="q11" value="wrong"> A) Csak reklám készítése a termékhez.</label>
+                <label><input type="radio" name="q11" value="correct"> B) A vállalat fogyasztóorientáltságát fejezi ki, a piaci kapcsolatok fejlesztésével.</label>
+                <label><input type="radio" name="q11" value="wrong"> C) Csak a belső adminisztráció megszervezése.</label>
+                <label><input type="radio" name="q11" value="wrong"> D) Csak a munkavállalók képzését jelenti.</label>
+            </div>
+
+            <!-- 12. kérdés -->
+            <div class="question-block">
+                <p>12. Mi az innováció a Fogalomlista szerint?</p>
+                <label><input type="radio" name="q12" value="wrong"> A) Csak új gépek vásárlása.</label>
+                <label><input type="radio" name="q12" value="wrong"> B) Mindenféle belső átszervezés, akkor is ha a fogyasztó semmit sem érez belőle.</label>
+                <label><input type="radio" name="q12" value="correct"> C) A fogyasztói igények új, magasabb minőségű kielégítése.</label>
+                <label><input type="radio" name="q12" value="wrong"> D) Csak reklámkampány indítása.</label>
+            </div>
+
+            <!-- 13. kérdés -->
+            <div class="question-block">
+                <p>13. Mi a piac?</p>
+                <label><input type="radio" name="q13" value="wrong"> A) Csak az a hely, ahol fizikai boltok vannak.</label>
+                <label><input type="radio" name="q13" value="correct"> B) Az eladók és vevők összessége, akik csere céljából lépnek kapcsolatba egymással.</label>
+                <label><input type="radio" name="q13" value="wrong"> C) Csak az állami beszerzések rendszere.</label>
+                <label><input type="radio" name="q13" value="wrong"> D) A vállalat belső értekezleteinek összessége.</label>
+            </div>
+
+            <!-- 14. kérdés -->
+            <div class="question-block">
+                <p>14. Mi a piaci részesedés?</p>
+                <label><input type="radio" name="q14" value="wrong"> A) A vállalat dolgozóinak száma a versenytársakhoz képest.</label>
+                <label><input type="radio" name="q14" value="correct"> B) A vállalat értékesítésének aránya az adott piac összes eladásához képest.</label>
+                <label><input type="radio" name="q14" value="wrong"> C) A vállalat nyereségének aránya az állami költségvetéshez képest.</label>
+                <label><input type="radio" name="q14" value="wrong"> D) A reklámköltség és az árbevétel aránya.</label>
+            </div>
+
+            <!-- 15. kérdés -->
+            <div class="question-block">
+                <p>15. Mi a kartell?</p>
+                <label><input type="radio" name="q15" value="wrong"> A) Több vállalat közös részvénykibocsátása.</label>
+                <label><input type="radio" name="q15" value="correct"> B) Több vállalat tevékenységének összehangolása a verseny akadályozására vagy torzítására.</label>
+                <label><input type="radio" name="q15" value="wrong"> C) Egy vállalat államosítása.</label>
+                <label><input type="radio" name="q15" value="wrong"> D) Egyetlen vállalat belső átszervezése.</label>
+            </div>
+
+            <button type="button" id="submitBtn">Kiértékelés</button>
+        </form>
+
+        <div id="result"></div>
+        <div id="message"></div>
+    </div>
+
+    <footer>
+        <p>Készítette: Rudolf Petra</p>
+        <p>Elérhetőség: rudolf.petra01@gmail.com</p>
+        <p id="vg">Vállalatgazdaságtan © 2025</p>
+    </footer>
+</body>
+</html>
