@@ -1,6 +1,6 @@
 készítő: Rudolf Petra
 
-URL cím:
+URL cím: https://rudolfpetra01.github.io/vallalatgazdasagtan-weboldal/
 
 téma: Közeledik a vizsgaidőszak, ezért arra gondoltam, hogy hasznos lehet egy weboldal, ami összefoglalja a vállalatgazdaságtan tantárgy kulcsfogalmait. A weboldalon tanulókártyák segítségével lehet elsajátítani a fogalmakat és egy kvízzel lehet tesztelni a tudásunkat.
 
@@ -13,5 +13,6 @@ Utolsó lépésként az üzenetet írom ki, ami egy elágazás. Ha 0-7 pontig te
 
 fonttípus: Ysabeau Infant (Google Fonts)
 ----> https://fonts.google.com/share?selection.family=Ysabeau+Infant:ital,wght@0,1..1000;1,1..1000
+
 
 Mesterséges intelligenciát használtam a weboldal készítése során, a tananyag, kvíz és tanulókártyás html-jeimet ChatGPT-vel generáltam ki, valamint a CSS és JavaScriptnél is kértem tőle segítséget, ha problémákba ütköztem. 
